@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm here ☕
 
-<!--
-**AvaJones456/AvaJones456** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **AvaJones456**, a automation engineer.
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🛠️ Build small, ship often
+- 🌱 Always learning new things
+- 💬 Ask me anything about code
+- 📚 Reading the source is the best documentation
+
+## Tech
+
+`Nuxt` `Docker` `Bun` `Swift` `Elixir` `Kafka`
+
+---
+
+_Night owl._
